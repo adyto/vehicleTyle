@@ -1,0 +1,148 @@
+{
+  "vehicleTypes": [
+    {
+      "id": 1,
+      "manufacturerName": "Toyota1",
+      "modelName": "Avanza",
+      "fuelTypeName": "Petrol",
+      "powerHpFrom": 90,
+      "powerHpTo": 105,
+      "engineCapacity": "1500 cc",
+      "yearRange": "2015-2021",
+      "transmission": "Automatic",
+      "description": "Kendaraan keluarga populer dengan efisiensi bahan bakar tinggi."
+    },
+    {
+      "id": 2,
+      "manufacturerName": "Honda2",
+      "modelName": "Civic",
+      "fuelTypeName": "Gasoline",
+      "powerHpFrom": 130,
+      "powerHpTo": 180,
+      "engineCapacity": "1800 cc",
+      "yearRange": "2016-2023",
+      "transmission": "Manual",
+      "description": "Sedan sport modern dengan performa dan desain elegan."
+    },
+    {
+      "id": 3,
+      "manufacturerName": "Suzuki3",
+      "modelName": "Ertiga",
+      "fuelTypeName": "Diesel",
+      "powerHpFrom": 90,
+      "powerHpTo": 120,
+      "engineCapacity": "1400 cc",
+      "yearRange": "2018-2024",
+      "transmission": "Automatic",
+      "description": "MPV dengan kenyamanan tinggi dan efisiensi bahan bakar."
+    },
+    {
+      "id": 4,
+      "manufacturerName": "Toyota4",
+      "modelName": "Avanza",
+      "fuelTypeName": "Petrol",
+      "powerHpFrom": 90,
+      "powerHpTo": 105,
+      "engineCapacity": "1500 cc",
+      "yearRange": "2015-2021",
+      "transmission": "Automatic",
+      "description": "Kendaraan keluarga populer dengan efisiensi bahan bakar tinggi."
+    },
+    {
+      "id": 5,
+      "manufacturerName": "Honda5",
+      "modelName": "Civic",
+      "fuelTypeName": "Gasoline",
+      "powerHpFrom": 130,
+      "powerHpTo": 180,
+      "engineCapacity": "1800 cc",
+      "yearRange": "2016-2023",
+      "transmission": "Manual",
+      "description": "Sedan sport modern dengan performa dan desain elegan."
+    },
+    {
+      "id": 6,
+      "manufacturerName": "Suzuki6",
+      "modelName": "Ertiga",
+      "fuelTypeName": "Diesel",
+      "powerHpFrom": 90,
+      "powerHpTo": 120,
+      "engineCapacity": "1400 cc",
+      "yearRange": "2018-2024",
+      "transmission": "Automatic",
+      "description": "MPV dengan kenyamanan tinggi dan efisiensi bahan bakar."
+    },
+    {
+      "id": 7,
+      "manufacturerName": "Toyota7",
+      "modelName": "Avanza",
+      "fuelTypeName": "Petrol",
+      "powerHpFrom": 90,
+      "powerHpTo": 105,
+      "engineCapacity": "1500 cc",
+      "yearRange": "2015-2021",
+      "transmission": "Automatic",
+      "description": "Kendaraan keluarga populer dengan efisiensi bahan bakar tinggi."
+    },
+    {
+      "id": 8,
+      "manufacturerName": "Honda8",
+      "modelName": "Civic",
+      "fuelTypeName": "Gasoline",
+      "powerHpFrom": 130,
+      "powerHpTo": 180,
+      "engineCapacity": "1800 cc",
+      "yearRange": "2016-2023",
+      "transmission": "Manual",
+      "description": "Sedan sport modern dengan performa dan desain elegan."
+    },
+    {
+      "id": 9,
+      "manufacturerName": "Suzuki9",
+      "modelName": "Ertiga",
+      "fuelTypeName": "Diesel",
+      "powerHpFrom": 90,
+      "powerHpTo": 120,
+      "engineCapacity": "1400 cc",
+      "yearRange": "2018-2024",
+      "transmission": "Automatic",
+      "description": "MPV dengan kenyamanan tinggi dan efisiensi bahan bakar."
+    },
+    {
+      "id": 10,
+      "manufacturerName": "Toyota10",
+      "modelName": "Avanza",
+      "fuelTypeName": "Petrol",
+      "powerHpFrom": 90,
+      "powerHpTo": 105,
+      "engineCapacity": "1500 cc",
+      "yearRange": "2015-2021",
+      "transmission": "Automatic",
+      "description": "Kendaraan keluarga populer dengan efisiensi bahan bakar tinggi."
+    },
+    {
+      "id": 11,
+      "manufacturerName": "Honda11",
+      "modelName": "Civic",
+      "fuelTypeName": "Gasoline",
+      "powerHpFrom": 130,
+      "powerHpTo": 180,
+      "engineCapacity": "1800 cc",
+      "yearRange": "2016-2023",
+      "transmission": "Manual",
+      "description": "Sedan sport modern dengan performa dan desain elegan."
+    },
+    {
+      "id": 12,
+      "manufacturerName": "Suzuki12",
+      "modelName": "Ertiga",
+      "fuelTypeName": "Diesel",
+      "powerHpFrom": 90,
+      "powerHpTo": 120,
+      "engineCapacity": "1400 cc",
+      "yearRange": "2018-2024",
+      "transmission": "Automatic",
+      "description": "MPV dengan kenyamanan tinggi dan efisiensi bahan bakar."
+    }
+  ]
+}
