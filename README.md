@@ -10,3 +10,6 @@ untuk menjalankan gunakan npm run start
 untuk menjalankan json server gunakan npx json-server --watch db.json --port 5000
 
 tadinya saya ingin menggunakan RapidAPI untuk RESTAPI yang di public setelah saya cari tahu ternyata sekarang kena limit yang sangat singkat untuk melanjutkannya harus melakukan pembayaran dan saya mencoba alternatif menggunakan json server dan ini saya baru untuk menggunakan json server ini tadinya saya ingin menggunakan data dummy pada umumnya tapi saya ingin mencoba json server ini.
+
+disini saya menggunakan TanStackQuery dan Typescript dan React
+serta menggunakan Ant Design untuk Stylish CSSnya
