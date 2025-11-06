@@ -22,7 +22,6 @@ function ManufactureList() {
   const { data, isLoading, isError } = useQuery({
     queryKey: ['vehicleTypes', page],
     queryFn: () => getVehicleTypes(page, pageSize),
-    // keepPreviousData: true,
   });
   console.log(data?.data);
   console.log(data);

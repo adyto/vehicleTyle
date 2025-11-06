@@ -13,3 +13,4 @@ tadinya saya ingin menggunakan RapidAPI untuk RESTAPI yang di public setelah say
 
 disini saya menggunakan TanStackQuery dan Typescript dan React
 serta menggunakan Ant Design untuk Stylish CSSnya
+Untuk paginationya masih belom solved

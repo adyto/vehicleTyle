@@ -31,7 +31,7 @@ function App() {
   // console.log(data);
   // console.log(typeId);
   // if (isLoading) return <p>Loading...</p>;
-  // if (isError) return <p>Error loading data 😢</p>;
+  // if (isError) return <p>Error loading data </p>;
 
   return (
     <Routes>
